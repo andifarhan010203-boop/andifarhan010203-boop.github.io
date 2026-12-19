@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "id.ikdhbone.app",
+        "sha256_cert_fingerprints": ["75:85:63:B8:29:74:4F:59:B2:96:7B:91:0E:66:88:D9:5D:99:C4:2E:68:EF:A1:BC:B6:27:F0:37:58:8B:5C:32"]
+      }
+    }]
